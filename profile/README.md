@@ -23,7 +23,12 @@
 
 - **Docs:** [docs.gullycore.xyz](https://docs.gullycore.xyz/)
 - **API:** `https://app.gullycore.xyz/v1`
-- **npm organisation:** [@gullycore](https://www.npmjs.com/org/gullycore), packages publishing soon
+- **npm:** `npm i @gullycore/sdk`
+- **npm:** `npm i @gullycore/connect`
+- **npm:** `npm i @gullycore/widgets`
+- **npm:** `npm i @gullycore/create-app`
+- **npm:** `npm i @gullycore/cli`
+- **npm organisation:** [@gullycore](https://www.npmjs.com/org/gullycore)
 - **Agent skill:** `npx skills add docs.gullycore.xyz` ([how](https://docs.gullycore.xyz/ai-agents/))
 
 ---
